@@ -29,7 +29,7 @@ Le immagini vengono elaborate sul tuo dispositivo e non vengono caricate online.
 ```html
 <scan-3d></scan-3d>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="https://cdn.jsdelivr.net/gh/TUO-UTENTE/NOME-REPOSITORY@main/scan3d.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/panellavallauri-eng/scan3d@main/scan3d.js"></script>
 ```
 
 La livecam richiede una pagina in HTTPS.

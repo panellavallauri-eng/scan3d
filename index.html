@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scansione 3D – da foto a STL</title>
+<meta name="description" content="Trasforma una foto in un rilievo 3D e scaricalo in formato STL, direttamente nel browser.">
+<style>:root{color-scheme:light dark}body{margin:16px;font-family:system-ui,sans-serif}header,footer{max-width:640px;margin:auto}footer{margin-top:24px;font-size:14px;opacity:.8}</style>
+</head>
+<body>
+<header>
+<h1>Scansione 3D</h1>
+<p>Scatta o scegli una foto, ottieni un rilievo 3D e scaricalo in STL.</p>
+</header>
+<scan-3d></scan-3d>
+<footer>
+<p>Le foto vengono elaborate sul tuo dispositivo e non vengono caricate online.</p>
+<p><a id="repo" hidden>Codice su GitHub</a></p>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="scan3d.js"></script>
+<script>
+// Su GitHub Pages ricava da solo il link al repository
+if (location.hostname.endsWith('.github.io')) {
+  const user = location.hostname.split('.')[0];
+  const name = location.pathname.split('/')[1] || location.hostname;
+  const a = document.getElementById('repo');
+  a.href = `https://github.com/${user}/${name}`;
+  a.hidden = false;
+}
+</script>
+</body>
+</html>
